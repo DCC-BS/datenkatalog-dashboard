@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "license": "GPL-3.0",
   "scripts": {
     "dev": "nuxt dev",
@@ -13,7 +13,7 @@
     "postinstall": "npx nuxt prepare"
   },
   "dependencies": {
-    "bs-dashboard-base": "github:StataBS/bs-dashboard-base#v0.2.4",
+    "bs-dashboard-base": "github:StataBS/bs-dashboard-base#v0.2.5",
     "d3": "^7.9.2",
     "nuxt": "^4.7.0",
     "reka-ui": "^2.11.0",
