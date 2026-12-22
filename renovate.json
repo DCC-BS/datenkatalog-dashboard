@@ -2,5 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/(^|/)Dockerfile$/"],
+      "matchStrings": ["npm install -g bun@(?<currentValue>\\S+)"],
+      "depNameTemplate": "bun",
+      "datasourceTemplate": "npm"
+    }
   ]
 }
